@@ -12,3 +12,6 @@ My work is guided by one principle:
 - **Code as Craft** — Software should be readable, reliable, and responsible. 
 - **Open Source as Legacy** — I build in public so others can learn, fork, improve, and rise. 
 - **Philosophy in Practice** — Aristotle’s virtues shape my architecture: balance, clarity, purpose. 
+
+### 🏛️ Projects
+- **[Diwan](https://github.com/diwan-dev)** — Java libraries for your app: database, collections, contracts.
